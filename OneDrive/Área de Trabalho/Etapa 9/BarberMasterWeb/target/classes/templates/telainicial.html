@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-br" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Barber Master</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body>
+
+    <div class="card card-custom shadow">
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark navbar-custom px-3">
+            <a class="navbar-brand fw-bold" href="#">BARBER MASTER</a>
+            <div class="ms-auto">
+                <ul class="navbar-nav">
+                    <li class="nav-item"><a class="nav-link" th:href="@{/}">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Sobre</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Contato</a></li>
+                </ul>
+            </div>
+        </nav>
+
+        <div class="card-body text-center">
+            <h2 class="fw-bold mb-4">SEJA BEM-VINDO AO SISTEMA <br> BARBER MASTER</h2>
+            <p class="lead mb-5">Acesse sua conta ou cadastre-se para prosseguir.</p>
+
+            <div class="row">
+                <div class="col-md-6">
+                    <h5 class="fw-bold mb-3">ÁREA DO CLIENTE</h5>
+                    <div class="d-flex flex-column align-items-center gap-2">
+                        <a th:href="@{/login-cliente-entrar}" class="btn btn-success btn-custom">Entrar (Já tenho conta)</a>
+                        <a th:href="@{/login-cliente}" class="btn btn-outline-success btn-custom">Cadastrar</a>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <h5 class="fw-bold mb-3">ÁREA DO PROFISSIONAL</h5>
+                    <div class="d-flex flex-column align-items-center gap-2">
+                        <a th:href="@{/login}" class="btn btn-primary btn-custom">Entrar (Já tenho conta)</a>
+                        <a th:href="@{/login-profissional}" class="btn btn-outline-primary btn-custom">Cadastrar</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="card-footer text-center bg-light py-3">
+            <p class="mb-0">© 2025 Barber Master</p>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    </body>
+</html>
+
+
+
